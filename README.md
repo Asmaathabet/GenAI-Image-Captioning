@@ -1,5 +1,5 @@
 # Image Captioning
-- Get an Audio that describe any image you entered by generating script and conver it to audio , Using image-to-text blip-image-captioning-large module and gtts, 
+- Generate an Audio that describe any image you entered by generating script and conver it to audio , Using image-to-text blip-image-captioning-large module and gtts, 
 
 # run: 
 1- Gradio
